@@ -1,4 +1,6 @@
-Welcome to the ### **> Unknown Facts of Java Script** wiki!
+Welcome to the **Unknown Facts of Java Script** wiki!
+
+***
 
 It doesn’t matter how many years we’ve been using Javascript, it has many nitty gritties that can surprises us almost every time. Knowing them will help us in writing robust code. I feel, it's hard to find them all alone. So we'll post our thoughts around this and commit the unknown facts with their reasons in this repo.
 
